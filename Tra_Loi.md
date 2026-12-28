@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | A | 1 / 1 / 1 / 2 / 4 / 4 | 1 / 1 / 1 / 2 / 4 / 4 | Đúng | Mobile-first chuẩn, đúng thứ tự khối `min-width`. |
 | B | 1 / 1 / 1 / 2 / 4 / 4 | 1 / 1 / 1 / 2 / 4 / 4 | Đúng | Desktop-first, hiển thị giống hệt lưới A nhưng ngược quy ước môn. |
-| C | 1 / 1 / 1 / 2 / 4 / 4 | 1 / 2 / 3 (hoặc 2) / 2 / 4 / 4 | Sai (ở 600, 700 px) | Trộn `max-width: 599px` và `min-width: 768px`, bỏ trống khoảng 600–767 px nên `flex-basis` về `auto` (co theo nội dung). |
+| C | 1 / 1 / 1 / 2 / 4 / 4 | 1 / 2 / 3 / 2 / 4 / 4 | Sai (ở 600, 700 px) | Trộn `max-width: 599px` và `min-width: 768px`, bỏ trống khoảng 600–767 px nên `flex-basis` về `auto` (co theo nội dung). |
 | D | 1 / 1 / 1 / 2 / 4 / 4 | 1 / 1 / 1 / 2 / 2 / 2 | Sai (từ 1024 px) | Đặt khối `min-width: 768px` **sau** `min-width: 1024px`, cùng độ ưu tiên nên `48%` luôn ghi đè `23%`. |
 | E | 1 / 1 / 1 / 2 / 4 / 4 | 1 / 1 / 2 / 2 / 3 / 4 | Sai (ở 700, 1024 px) | Dùng `flex-basis: 300px` cố định với `gap: 1rem` (16 px) trong vùng `main` có lề trong `2rem` (32 px): ở 700 px còn 668 px (vừa 2 thẻ = 616 px); ở 1024 px còn 992 px (chỉ vừa 3 thẻ = 932 px, thiếu chỗ cho thẻ thứ 4 = 1248 px). |
 
